@@ -20,525 +20,385 @@
 \begin{document}
 
 \title{Measurement of $J/\psi$ and $\psi^\prime$ production in $p+p$ and
-	$p+d$ interactions at \SI{120}{\GeV}}
+$p+d$ interactions at \SI{120}{\GeV}}
 \input{author}
+
 \date{\today}
 
 \begin{abstract}
-	High-mass dimuon production in $p+p$ and $p+d$ interactions has been measured
-	in the Fermilab SeaQuest experiment with \SI{120}{\GeV} proton beam.
-	We report the $(p+d) / (p+p)$ cross section
-	ratios for $J/\psi$ and $\psi^\prime$ production covering the forward
-	rapidity region of $0.3 < x_F <0.8$. Unlike the
-	$(p+d) / (p+p)$ Drell-Yan cross section ratios which are
-	sensitive to the sea-quark flavor in the proton, the corresponding
-	ratios for charmonium production are primarily
-	sensitive to the gluon contents in the proton relative to that in the
-	neutron. The measured charmonium cross section ratios are consistent with
-	unity, in notable contrast to that of the Drell-Yan process.
-	The absolute $J/\psi$ and
-	$\psi^\prime$ cross sections versus $x_F$
-	are also obtained and compared with NRQCD calculations. The $x_F$ dependence
-	of the $\psi^\prime / (J/\psi)$ cross section ratios suggests the increasing
-	importance of quark-antiquark annihilation process for $\psi^\prime$
-	production.
-	\todo[author=chleung,inlinewidth=12cm]{Should we shift the focus to cross section?}
+We report the $p+p$ and  $p+d$ differential cross sections
+for $J/\psi$ and $\psi^\prime$ production at \SI{120}{\GeV} covering the forward
+rapidity region of $0.4 < x_F <0.95$. Theoretical calculations based
+on the NRQCD framework are in excellent agreement with the $J/\psi$ data, 
+but underestimate the magnitude of the $\psi^\prime$ cross sections. 
+The $\sigma_{pd}/2\sigma_{pp}$ 
+cross section ratios are observed to be significantly different for the
+Drell-Yan process and $J/\psi$ production, reflecting their different 
+production mechanisms.
+We find that the $\sigma_{pd}/2\sigma_{pp}$
+ratios for $J/\psi$ production at the forward $x_F$ region 
+are sensitive to the $\bar d / \bar u$ flavor asymmetry of the proton
+sea, analogous to the Drell-Yan process.
 \end{abstract}
 
 \pacs{14.20.Dh,14.65.Bt,13.60.Hb}
 
 \maketitle
 
-\section{Introduction}
+%\section{I. Introduction}
 
-The SeaQuest experiment at Fermilab was designed to measure high-mass dimuons
+The SeaQuest experiment at Fermilab measures high-mass dimuons
 produced in the interaction of \SI{120}{\GeV} proton beam with various targets
-including liquid hydrogen, liquid deuterium, and solid nuclear
+including liquid hydrogen, liquid deuterium, and solid nuclear 
 targets~\cite{aidala2019}. Dimuons
-originating from the Drell-Yan process~\cite{drell1970} as well as from the
-decay of charmonium
-states ($J/\psi$ and $\psi^\prime$) were collected simultaneously.
-Results from SeaQuest on the $(p+d) / (p+p)$ Drell-Yan cross section ratio,
+originating from the Drell-Yan process~\cite{drell1970} as well as from the 
+decay of charmonium 
+states ($J/\psi$ and $\psi^\prime$) were collected simultaneously. 
+Results from SeaQuest on the $\sigma_{pd}/2\sigma_{pp}$ 
+Drell-Yan cross section ratio, 
 which is sensitive
-to the $\bar d / \bar u$ flavor asymmetry in the proton, were reported
+to the $\bar{d}/ \bar{u}$ flavor asymmetry in the proton, were reported
 recently~\cite{dove2021,dove2023}. In this paper, we present results from
 SeaQuest on the $J/\psi$ and $\psi^\prime$ charmonium production in $p+p$
 and $p+d$ interactions with \SI{120}{\GeV} proton beam.
 
-Unlike the Drell-Yan process which primarily involves the
+Unlike the Drell-Yan process which primarily involves the  
 quark - antiquark annihilation via electromagnetic interaction, charmonium
 production proceeds via strong interaction containing contributions from
 both the quark-antiquark annihilation and the gluon-gluon
 fusion processes. The simultaneous measurement of these two very different
-processes provides complimentary
+processes provides complementary
 information on the partonic structures of the nucleon. In particular,
-the $(p+d) / (p+p)$ cross section ratio for charmonium production is expected
-to be sensitive to the ratio of the gluon distributions in the proton
-and deuteron.
+the $\sigma_{pd}/2\sigma_{pp}$ ratio for charmonium 
+production is expected
+to be sensitive to the ratio of the gluon distributions in the proton 
+and neutron, as well as the $\bar{d}/ \bar{u}$ ratio in the proton.
 
-Charge symmetry (CS) operation corresponds to
-a rotation of $180^\circ$ along the second axis of the
-isospin space. This operation interchanges up and down quarks, as well
-as proton and neutron.
-%Evidence for the violation of charge symmetry at the hadronic level has been
-%reported in interactions such as the $d d \to {\pi^0}~^4\mbox{He}$
-%reaction~\cite{stephenson2003}
-%and the $n p \to \pi^0 d$ reaction~\cite{opper2003}.
-Violation of charge symmetry is predicted at the
-partonic level, although there exists no experimental evidence
-so far~\cite{londergan2010}. Since gluon is an iso-scalar particle, charge symmetry
+If quark-antiquark annihilation is the dominant process for charmonium
+production, the $\sigma_{pd}/2\sigma_{pp}$ ratio would provide an
+independent measurement of the $\bar{d}/ \bar{u}$ flavor asymmetry in the
+proton~\cite{peng1995}, complementary to the Drell-Yan process.
+On the other hand, if gluon-gluon fusion is the dominant process, the
+$\sigma_{pd}/2\sigma_{pp}$ ratio could probe the relative gluon content
+in the proton and neutron, providing a test of the charge symmetry (CS)
+at the partonic level. The CS operation interchanges
+the up and down quarks, and it also interchanges proton and neutron.
+Violation of CS is predicted at both the hadronic~\cite{stephenson2003,opper2003} 
+and the
+partonic levels~\cite{londergan2010}. Since gluon is an iso-scalar particle, CS
 requires that the gluon distributions in the proton and neutron
-should be identical. A sensitive measurement of the
-gluon contents in proton and neutron could provide a test of CS at
+are identical. A measurement of the
+gluon contents in proton and neutron could test CS at
 the partonic level~\cite{piller1996,zhu2008,lansberg2012}.
 
-While proton-induced charmonium production is generally dominated
+While proton-induced charmonium production is often dominated
 by the gluon-gluon fusion process~\cite{vogt1999}, the
-quark-antiquark annihilation process can also contribute.
-The quark-antiquark annihilation is sensitive to the
-$\bar{d} / \bar{u}$ flavor asymmetry in the proton, while the
-gluon-gluon fusion is sensitive to the gluon contents in proton and
-neutron. The relative importance of these two
-processes depends on the beam energy as well as on the
-Feynman-$x$ ($x_F$) of the charmonium~\cite{peng1995}. Therefore, the
-beam-energy and the $x_F$ dependencies
-of the $(p+d) / (p+p)$ cross section ratio for $J/\psi$ production
-could reveal the relative importance of these two processes.
+quark-antiquark annihilation process could also contribute significantly.
+The relative importance of these two
+processes depends on the beam energy and on the
+rapidity ($x_F$) of the charmonium~\cite{peng1995}.
+The NA51 Collaboration reported a measurement of the $p+p$ and $p+d$
+cross sections for charmonium production at \SI{450}{\GeV} at a single value of
+rapidity ($x_F \sim 0$)~\cite{abreu1998}. The SeaQuest measurement covers a
+broader kinematic range of $0.3 < x_F < 0.8$ at a lower beam energy of
+\SI{120}{\GeV}. These two measurements could provide complementary information.
 
-The NA51 Collaboration reported a measurement of the $(p+d) / (p+p)$ cross
-section ratios for charmonium production at \SI{450}{\GeV} at a single value of
-rapidity ($x_F \sim 0.$)~\cite{abreu1998}. The present measurement covers the
-kinematic range of $0.3 < x_F < 0.8$. The lower beam energy of \SI{120}{\GeV}
-for the SeaQuest experiment is also expected to probe
-the parton distributions at larger values of $x$, the fractional momentum
-carried by the partons, than accessed by the NA51 experiment at \SI{450}{\GeV}.
-
-%The organization of this paper is as follows. Following this introduction,
-%the SeaQuest experiment will be described in Section II.
-%Section III will present the procedure for data analysis and Monte-Carlo
-%simulation. Results of the $x_F$ dependencies of the $p+d$ and $p+p$
-%cross sections will be presented in Section IV. 
-%will be presented in Section IV. The $(p+d)/(p+p)$ $J/\Psi$ cross section
-%ratios will be compared with the Drell-Yan ratios, followed by Conclusions.
-
-\section{The SeaQuest Experiment}
-
-The SeaQuest experiment was performed using a \SI{120}{\GeV} proton beam from the
+The SeaQuest experiment was performed using a \SI{120}{\GeV} proton beam from the 
 Fermilab Main Injector. The SeaQuest dimuon spectrometer was designed for
 detecting high-mass dimuon pairs produced in the interaction of proton
 with various targets. Details of the SeaQuest spectrometer can be found
-elsewhere~\cite{aidala2019,dove2021,dove2023}. A primary proton beam containing
-up to $6 \times 10^{12}$ protons in a 4-second long beam spill every minute
-was incident upon one of three identical \SI{50.8}{\cm} long cylindrical
+elsewhere~\cite{aidala2019,dove2021,dove2023}. A primary proton beam containing 
+up to $6 \times 10^{12}$ protons in a 4-second long beam spill every minute 
+was incident upon one of three identical 50.8-cm long cylindrical 
 stainless steel
 target flasks. The targets alternated between liquid hydrogen, liquid deuterium,
-and the empty flask targets. A Beam Intensity Monitor (BIM) Cherenkov counter
-was placed in the beam to record the instantaneous proton intensity for
-each \SI{1}{\ns} long RF bucket at \SI{53}{\MHz} repetition rate.
-%The BIM is essential
-%for measuring the integrated beam luminosity, and to inhibit triggers
-%occuring within RF buckets containing large number of protons 
-%exceeding a preset threshold. 
-%This significantly reduces the data-acquisition
-%deadtime by not triggering on events which are too noisy to be 
-%reliably reconstructed.  
+and the empty flask targets. A Cherenkov counter 
+was placed in the beam to record the instantaneous proton intensity for 
+each 1-ns long RF bucket at 53 MHz repetition rate.  
 
 \begin{figure}[tb]
-	\includegraphics*[width=\linewidth]{massFit/massfit_LD2}
-	\caption{Dimuon mass distribution for events collected
-		on liquid deuterium target for the second data set.
-		The data points (solid circles) are
-		compared with a fit consisting of various components. The dashed curves are
-		for the $J/\psi$ and $\psi^\prime$ resonances, and the dotted curve is from the
-		empty target flask. The accidental background is represented as the
-		dot-dashed curve, and the Drell-Yan dimuons are displayed as the solid curve.}
-	\label{Fig:LD2_Mass}
+\includegraphics*[width=\linewidth]{massfit_LD2.pdf}
+\caption{Dimuon mass distribution for events collected 
+on liquid deuterium target for the second data set.
+The data points (solid squares) are
+compared with a fit (solid blue line) consisting of 
+various components (see text).} 
+\label{fig:LD2_Mass}
 \end{figure}
 
-%\begin{figure}[tb]
-%\includegraphics*[width=\linewidth]{LD2_massfit.eps}
-%\caption{Same as Fig.~\ref{Fig:LH2_Mass}, but for data collected on 
-%the liquid hydrogen target.}
-%\label{Fig:LD2_Mass}
-%\end{figure}
-
-The SeaQuest spectrometer consists of two dipole magnets and
+The SeaQuest spectrometer consists of two dipole magnets and 
 four detector stations equipped with hodoscopes and tracking chambers.
-Central to the spectrometer are two large dipole magnets.
-The first magnet downstream of the target is a solid iron magnet which
-also serves as a beam-dump and a hadron absorber. The second
-magnet serves as a momentum analyzing magnet. Dimuon events
-were triggered based on the requirement of a triple hodoscope
-coincidence with a pattern consistent with a muon pair originating
-from the target. Various diagnostic triggers were also implemented.
-In particular, the ``single-muon" trigger was used to evaluate the
-accidental dimuon
-background. The ``random" trigger sampled the
+A solid iron magnet downstream of the target focuses the dimuons and
+also serves as a beam-dump and a hadron absorber. An open magnet further 
+downstream measures the muon momentum. The dimuon trigger 
+requires a triple hodoscope coincidence with a pattern consistent with
+a muon pair originating from the target. Various diagnostic triggers 
+are also implemented. In particular, the ``single-muon" trigger 
+is used to evaluate the accidental dimuon
+background, and the ``random" trigger samples the
 detector response during the data-taking.
-% and provided input to the
-%Monte-Carlo simulation of the experiment.
-
-%\begin{table}[tbp]
-
-%\caption{Yields and average values of kinematic variables
-%for $J/\psi$ and $\psi^\prime$ events measured in $p+p$ and $p+d$ collisions in SeaQuest.}
-%  \label{tab:tabyield}
-%  \begin{tabular}{cccc}
-%hline
-%\hline
-%Reaction & Yield & $\langle x_F \rangle$ 
-%& $\langle p_T \rangle$ \\ \hline
-%$p+p \to J/\psi$ & xx & xx & xx\\
-%$p+p \to \psi^\prime$ & xx & xx & xx\\
-%$p+d \to J/\psi$ & xx & xx & xx\\
-%$p+d \to \psi^\prime$ & xx & xx & xx\\
-%\hline
-%\hline
-%\end{tabular}
-%\end{table}
-
-\section{Data Analysis}
 
 \begin{figure}[tb]
-	\includegraphics*[width=\linewidth]{crossSections/xF/cs_xF_full}
-	\caption{The differential cross
-		section per nucleon $d\sigma / d x_F$ for $J/\psi$ and $\psi^\prime$
-		production in $p+p$ and $p+d$ interaction at \SI{120}{\GeV}.
-		The curves correspond to NRQCD calculation using the LDMEs obtained
-		in \cite{chang2023} and the nucleon PDFs from \cite{hou2021}.}
-	\label{fig:cs_xF}
+\includegraphics*[width=\linewidth]{cs_xF_NNPDF_full.pdf}
+\caption{The differential cross
+section per nucleon $d\sigma / d x_F$ for $J/\psi$ and $\psi^\prime$
+production in $p+p$ and $p+d$ interaction at \SI{120}{\GeV}.
+The curves correspond to NRQCD calculation using the LDMEs obtained
+in~\cite{chang2023} and the nucleon PDFs from NNPDF4.0~\cite{ball2022a}.}
+\label{fig:cs_xF}
 \end{figure}
 
-The SeaQuest data sets are separated into two parts, each containing
-roughly half of the total collected data. The first part includes data
-taken between June 2014 and July 2015, and the second part covered the
+The SeaQuest data sets are separated into two parts, each containing 
+roughly half of the total data sample. The first part includes data 
+taken between June 2014 and July 2015, and the second part covers the 
 remaining period up to July 2017.
-Results on the analysis of the Drell-Yan events from the first data set
-have already been reported~\cite{dove2021,dove2023}. For the charmonium data
-reported in this paper, we have analyzed the full SeaQuest data sets.
-Since the trigger conditions and the detector configuration for the two
+Results on the analysis of the Drell-Yan events from the first data set 
+have already been reported~\cite{dove2021,dove2023}. In this paper, 
+we have analyzed the full SeaQuest data sets. 
+Since the trigger conditions and the detector configuration for the two 
 data sets are not identical, the analysis was performed
-separately for each data set. Results obtained from the two data sets
-are first compared to check their consistency, and then combined for
-the final results.
+separately for each data set. Results obtained from the two data sets 
+are first compared to check their consistency, and then combined for 
+the final results.    
 
 \begin{figure}[tb]
-	\includegraphics*[width=\linewidth]{crossSections/pT/cs_pT_full}
-	\caption{The differential cross
-		$d\sigma / d p^2_T$ per nucleon for $J/\psi$ and $\psi^\prime$
-		production in $p+p$ and $p+d$ interaction at \SI{120}{\GeV}.
-		The curves correspond to fits using the Kaplan form described in the
-		text.}
-	\label{fig:cs_pT}
+\includegraphics*[width=\linewidth]{cs_pT_full.pdf}
+\caption{The differential cross section per nucleon
+$d\sigma / d p^2_T$ for $J/\psi$ and $\psi^\prime$
+production in $p+p$ and $p+d$ interaction at \SI{120}{\GeV}.
+The curves correspond to fits using the Kaplan form described in the
+text.}
+\label{fig:cs_pT}
 \end{figure}
 
-Tracks reconstructed in the drift chambers were extrapolated
+Details of the data analysis procedure can be found 
+in Refs.~\cite{dove2021,dove2023}.
+Candidate muon tracks reconstructed in the drift chambers are extrapolated
 to the target region. Only dimuon events consistent with originating
-from the target were selected. The target
-position was then used to
+from the target are selected. The target position is then used to
 refine the parameters of each muon pair. The resulting
-RMS mass resolution for $J/\psi$ is $\sim$\SI{200}{\MeV}.
-This resolution is dominated by the finite target length and the
+RMS mass resolution for $J/\psi$ is $\sim$\SI{200}{\MeV},
+dominated by the finite target length and the
 multiple scattering of muons in the iron magnet.
 
-\Cref{Fig:LD2_Mass} shows the dimuon mass spectrum for the data
-collected with the
-liquid deuterium target for the second data set. A comparison with the
-dimuon mass spectrum obtained for the first data set,
+\Cref{fig:LD2_Mass} shows the dimuon mass spectrum for $p+d$
+data collected in the second data set. A comparison with the 
+mass spectrum obtained for the first data set, 
 reported in~\cite{dove2023}, shows
-a small but noticeable difference attributed to the different
-trigger conditions.
+some small difference attributed to the minor changes in  
+trigger conditions and spectrometer settings. 
 
 To extract the yields of $J/\psi$ and
-$\psi^\prime$, the dimuon mass spectrum was fitted by
-including several components. First, the
-data collected with empty target flask
-are used to determine the background originating from sources other than the
-liquid target. Second, a Monte-Carlo (M-C) based on
-GEANT4 was performed to obtain the expected line shapes of the $J/\psi$
-and $\psi^\prime$ resonances. It first generated the ``clean"
-dimuon events, which were then embedded by the additional hits in the detectors
-according to the data collected with the ``random" trigger. This
-procedure ensures that the spectrometer responses to the background hits
-are properly taken into account.
-Third, dimuons from the Drell-Yan process are simulated using
+$\psi^\prime$, the dimuon mass spectrum is fitted by 
+including several components. First, 
+data collected with the empty target flask
+are analyzed to determine the background originating 
+from sources other than the liquid. Second, Monte-Carlo (M-C) simulation 
+based on 
+GEANT4 is performed to obtain the expected line shapes of the $J/\psi$ 
+and $\psi^\prime$ resonances. The ``clean" 
+dimuon events are then embedded with additional hits in the detectors 
+using data collected with the ``random" trigger. This
+procedure accounts for the spectrometer responses to background hits.
+Third, dimuons from the Drell-Yan process are simulated using 
 next-to-leading order
-calculation with the CTEQ14 parton distributions.
-%These M-C
-%Drell-Yan events were generated using next-to-leading order
-%calculations and the CTEQ14 parton distributions.
-The embedding procedure was also applied to the Drell-Yan M-C data.
-Finally, the accidental background, caused by two independent
+calculation~\cite{catani2009} with the CT14 parton 
+distributions~\cite{dulat2016}.
+The embedding procedure is also applied to the Drell-Yan M-C data.
+Finally, the accidental dimuon background, caused by two independent 
 interactions within the same RF bucket, is simulated
-by forming a random combination of data collected with the
+by forming a random combination of data collected with the 
 ``single-muon" trigger, as discussed in detail in Ref.~\cite{dove2023}.
-These embedded M-C events were then analyzed by applying cuts identical
+These embedded M-C events are then analyzed by applying cuts identical 
 to those for the real data.
 
-A fit to the $p+d$ dimuon data,
+A fit to the $p+d$ dimuon data, 
 allowing the normalizations of
-the various components except the empty flask data to vary, is
-shown in \cref{Fig:LD2_Mass}.
+the various components except the empty flask data to vary, is 
+shown in \cref{fig:LD2_Mass}. 
 The data are well described by the combination of various
-components. The adequacy of this approach is further supported by the excellent
-agreement for the extracted Drell-Yan $(p+d) / (p+p)$ cross section ratio
-between this method~\cite{dove2023} and an independent intensity-extrapolation
-method adopted in Ref.~\cite{dove2021}.
+components. The adequacy of this approach is further validated by the excellent
+agreement between this method~\cite{dove2023} and an independent 
+intensity-extrapolation method~\cite{dove2021} for the extracted 
+Drell-Yan $\sigma_{pd}/2\sigma_{pp}$ Drell-Yan cross section ratios.
 
-%Figure~\ref{Fig:LH2_Mass} shows the dimuon mass distribution for 
-%events passing all analysis
-%cuts for the data collected on the liquid hydrogen target. The various curves
-%in Fig.~\ref{Fig:LH2_Mass} correspond to the different components 
-%analogous to those in Fig.~\ref{Fig:LD2_Mass}.
-%The good agreement between the data and the fit indicates the suitability of
-%this approach to extract the $J/\psi$ yield. Good agreement between the first
-%data set and the fit was also obtained for the first data set, as shown in
-%Ref.~\cite{Dove22}. 
-%Table~\ref{tab:tabyield} 
-%shows the numbers of $J/\psi$ and $\psi^\prime$ events for $p+p$ and $p+d$
-%extracted from the analysis of both data sets. The mean values of the 
-%$x_F$ and $p_T$ kinematic variables 
-%are also listed in Table~\ref{tab:tabyield}. We recall
-%the following definitions of the $J/\psi$ kinematic variable:
-%\begin{equation}
-%x_F = \frac{P_L}{P_{max}} = \frac{2P_L}{\sqrt s (1-M^2/s)},
-%\label{eq:eq1}
-%\end{equation}
-%where $P_L$ is the longitudinal momentum of $J/\psi$ and $P_{max}$
-%is the maximum momentum for $J/\psi$ in the hadron-hadron center-of-mass
-%frame. $M$ and $\sqrt s$ are the $J/\psi$ mass and the hadron-hadron total
-%energy, respectively. From the $J/\psi$ four momentum $Q$, the variables
-%$x_1$ and $x_2$ are obtained:
-%\begin{equation}
-%x_1 = \frac{P_2 \cdot Q}{P_1 \cdot P}~~~ \mbox{and}~~~ 
-%x_2 = \frac{P_1 \cdot Q}{P_2 \cdot P},
-%\label{eq:eq2}
-%\end{equation}
-%where $P_1$ and $P_2$ are the four momenta of the projectile and target hadron,
-%respectively, and $P$ is the sum of $P_1$ and $P_2$.
+\begin{table*}
+  \caption{The differential cross sections per nucleon, $d\sigma/dx_F$
+(in \unit{\nano\barn}), for $J/\psi$ and $\psi^\prime$ production in $p+p$ and $p+d$
+collisions at \SI{120}{\GeV} for different $x_F$ bins.
+The statistical and the systematic uncertainties are also shown.}
+  \label{tab:xfcros}
+  \begin{center}
+\input{table/xF_full_combined.tex}
+\end{center}
+\end{table*}
 
 To obtain the charmonium differential cross sections,
-the data were split into bins of $x_F$ and $p_T$ and each dimuon mass
-spectrum was fitted with the procedure described earlier
+the data were split into bins of $x_F$ and $p_T$ and the dimuon mass 
+spectrum for each bin is fitted with the procedure described earlier 
 to extract the $J/\psi$ and $\psi^\prime$ yield.
-We recall the following definitions of $x_F$:
+We note the following definitions of $x_F$~\cite{dove2021}:
 \begin{equation}
-	x_F = \frac{2P_L}{\sqrt{s} (1-M^2/s)},
-	\label{eq:eq1}
+x_F = \frac{2P_L}{\sqrt{s}(1-M^2/s)},
+\label{eq:eq1}
 \end{equation}
 where $P_L$ is the longitudinal momentum of the charmonium.
-$M$ and $\sqrt s$ are the $J/\psi$ mass and the hadron-hadron total
-energy, respectively.
+$M$ and $\sqrt{s}$ are the charmonium mass and the hadron-hadron total
+energy, respectively.   
 The charmonium production cross section is obtained as follows
 \begin{equation}
-	d\sigma = \frac{Y}{Acc \cdot Eff \cdot Lum},
-	\label{eq:eq2}
-\end{equation}
-where $Y$ is the number of $J/\psi$ or $\psi^\prime$ events
-for each $x_F$ or $p_T$ bin, $Acc$ the spectrometer acceptance,
-$Eff$ the efficiency for  analysis cuts, and $Lum$ the effective
-luminosity including the data-acquisition deadtime.
+d\sigma = \frac{dY}{Acc \cdot Eff \cdot Lum}, 
+\label{eq:eq2}
+\end{equation}    
+where the yield $dY$ is the number of $J/\psi$ or $\psi^\prime$ events
+for each $x_F$ or $p_T$ bin, $Acc$ the spectrometer acceptance, 
+$Eff$ the efficiency for  analysis cuts, and $Lum$ the effective 
+luminosity including the data-acquisition deadtime. 
 
-The values of $d\sigma/ d x_F$ per target nucleon for $J/\psi$ and
-$\psi^\prime$ production in $p+p$ and $p+d$ collisions are shown in
+\begin{table*}
+  \caption{The differential cross sections per nucleon, $d\sigma / dp^2_T$
+ (in \unit{\nano\barn\per\GeV\squared}),
+for charmonium production in $p+p$ and $p+d$
+collisions at \SI{120}{\GeV} for different $p_T$ bins.
+The statistical and the systematic uncertainties are also shown.}
+  \label{tab:ptcros}
+  \begin{center}
+  \input{table/pT_full_combined.tex}
+\end{center}
+\end{table*}
+
+
+The $x_F$ dependence of $J/\psi$ and
+$\psi^\prime$ production cross sections in $p+p$ and $p+d$ collisions 
+is shown in 
 \cref{fig:cs_xF} and listed
 in \cref{tab:xfcros}. The $d\sigma/ d x_F$ differential cross sections are
-obtained by using a $p_T$ distribution in the acceptance calculation
+obtained from the acceptance calculation using a $p_T$ distribution 
 which best fits the data. The systematic uncertainties
 include an overall normalization
-uncertainty, common to both the $p+p$ and $p+d$ cross sections.
-Other systematic errors are from the uncertainty of the fitting
-of the mass distributions and the detector efficiencies.
-\todo[author=JCPeng]{Add the discussion on the NRQCD calculations and the comparison
-	with the data. Also mention the broader xF distribution for
-	$\psi^\prime$ versus $J/\psi$.}
+uncertainty, common to both $p+p$ and $p+d$ cross sections.
+Other systematic errors arise from the uncertainty of the fitting 
+of the mass distributions, the form of the $p_T$ dependence, the
+assumption of isotropic decay angular distribution, and the detector 
+efficiencies.
 
-\begin{table*}
-	\caption{The differential cross sections per nucleon, $d\sigma/dx_F$
-		(in \unit{\nano\barn}),
-		for $J/\psi$ and $\psi^\prime$ production in $p+p$ and $p+d$
-		collisions at \SI{120}{\GeV} for different $x_F$ bins.
-		The statistical and the systematic uncertainties are also shown.}
-	\begin{center}
-		\label{tab:xfcros}
-		\input{table/xF_full_combined.tex}
-	\end{center}
-\end{table*}
+\begin{figure}[tb]
+\includegraphics*[width=\linewidth]{pdpp_xF_NNPDF.pdf}
+\caption{The $p+d/p+p$ per nucleon cross section ratios for $J/\psi$
+versus $x_F$ from SeaQuest.
+For comparison, the ratios for the Drell-Yan cross sections~\cite{dove2023} are
+also shown. The solid curve is the calculation for the $J/\psi$ cross section
+ratios at \SI{120}{\GeV} in the NRQCD model using the proton PDFs 
+from NNPDF4.0~\cite{ball2022a}.
+The dashed curve represents the NLO Drell-Yan cross section ratios
+calculated with the same PDFs.}
+\label{fig:pdpp}
+\end{figure}
 
-The $p_T$ dependencies of the $J/\psi$ and $\psi^\prime$
-cross sections are shown in \cref{fig:cs_pT} and listed in \cref{tab:ptcros}
+The $d\sigma/dx_F$ distributions of charmonium production are compared
+with theoretical calculations in \cref{fig:cs_xF}. The calculation was performed
+in the non-relativistic QCD (NRQCD)~\cite{bodwin1995} approach, 
+which is based on
+the factorization of the heavy-quark $Q \bar{Q}$ pair production
+and its subsequent hadronization. The $Q \bar{Q}$ production includes
+the subprocesses of gluon-gluon fusion, quark-antiquark annihilation,
+and quark-gluon interaction. The hadronizations 
+into quarkonium bound states are described by a set of 
+long-distance matrix elements (LDMEs), assumed to be universal
+and fixed by the experimental data~\cite{beneke1996}. The LDMEs 
+are taken from a recent global fit to fixed-target $J/\psi$ and
+$\psi^\prime$ production data~\cite{chang2023}. Figure 2 shows that the
+$J/\psi$ $d\sigma / d x_F$ data for $p+p$ and $p+d$ are very well 
+described by the NRQCD calculation. 
+For the $\psi^\prime$ production data, the shape of $x_F$ 
+distribution is in reasonable agreement with NRQCD, but the 
+magnitude of the calcuated cross section is lower than the data.
+This suggests that the LDMEs for the $\psi^\prime$ production
+might not be well determined from relatively sparse existing 
+$\psi^\prime$ data. Thus, the 
+data from this measurement could further
+constrain the LDMEs for $\psi^\prime$ production in future global analyses.
+
+The $p_T$ dependence of the $J/\psi$ and $\psi^\prime$
+cross sections is shown in \cref{fig:cs_pT} and listed in \cref{tab:ptcros}.
 for $p+p$ and $p+d$. The $d \sigma / d p_T^2$ differential
-cross sections are obtained by integrating over the $-1<x_F<1$ range
-using a parametrization which best describes the data.
-These $p_T$ distributions are fitted with
-the parametrization $d\sigma/dp_t^2 = c (1+p_t^2/p_0^2)^{-6}$\cite{kaplan1978}
+cross sections are obtained by using the $x_F$ distribution obtained 
+from the NRQCD to evaluate the spectrometer acceptance for $J/\psi$ 
+and $\psi^\prime$. These $p_T$ distributions are fitted with
+the parametrization $d\sigma/dp_T^2 = c \left(1+p_T^2/p_0^2\right)^{-6}$~\cite{kaplan1978}
 and the results of the fits are shown in \cref{fig:cs_pT}.
+The values of $p_0$ are also listed in \cref{tab:ptcros}, 
+showing very 
+similar values for $p+p$ and $p+d$, as well as for $J/\psi$ 
+and $\psi^\prime$.  
 
-\begin{table*}
-	\caption{The differential cross sections per nucleon, $d\sigma / dp^2_T$
-		(in \unit{\nano\barn\per\GeV\squared}),
-		for charmonium production in $p+p$ and $p+d$
-		collisions at \SI{120}{\GeV} for different $p_T$ bins.
-		The statistical and the systematic uncertainties are also shown.}
-	\label{tab:ptcros}
-	\begin{center}
-		\input{table/pT_full_combined.tex}
-	\end{center}
-\end{table*}
-
-The $\sigma(p+d)/2\sigma(p+p)$ ratios for $J/\psi$ production are shown in
-\cref{fig:pdpp} as a function of $x_F$.
+The $\sigma_{pd}/2\sigma_{pp}$ $J/\psi$ cross section ratios versus $x_F$ 
+are shown in \cref{fig:pdpp}.
 As a result of the identical target geometry
 of the two liquid targets and the frequent interchange between the targets,
-most of the systematic uncertainties cancel out in the
-$(p+d)/(p+p)$ cross section ratio. The remaining uncertainties in the
-SeaQuest $(p+d)/(p+p)$ $J/\psi$
-and $\psi^\prime$ cross section
-ratios shown in \cref{fig:pdpp} have dominant contributions from the uncertainties
-associated with the extraction of the yields $Y$.
-
-Also shown in \cref{fig:pdpp} is the $(p+d)/(p+p)$ $J/\psi$
-and $\psi^\prime$ cross section
-ratios measured by the NA51 Collaboration~\cite{abreu1998} with \SI{450}{\GeV} proton
-beam. Both the NA51 and the SeaQuest
-results show the cross section ratios for $J/\psi$
-production are closer to unity than for
-the Drell-Yan process~\cite{dove2023}, also
-shown in \cref{fig:pdpp}.
-
-\begin{figure}[tb]
-	\includegraphics*[width=\linewidth]{crossSections/xF/pdpp_xF}
-	\caption{The $p+d/p+p$ per nucleon cross section ratios for $J/\psi$
-		versus $x_F$ from SeaQuest.
-		For comparison, the ratios for the Drell-Yan cross sections~\cite{dove2023} are
-		also shown. The solid curve is the calculation for the $J/\psi$ cross section
-		ratios at \SI{120}{\GeV} in the NRQCD model using the proton PDFs from NNPDF4.0.
-		The dashed curve represents the NLO Drell-Yan cross section ratios
-		calculated with the same PDFs~\cite{dove2023}.}
-		\todo{Confirm which PDF to use}
-	\label{fig:pdpp}
-\end{figure}
-
-\begin{figure}[tb]
-	\missingfigure{Energy dependence of the per nucleon $J/\psi$ production
-		cross section}
-	\caption{Energy dependence of the per nucleon $J/\psi$ production
-		cross section with proton beam. The solid curve corresponds to the NRQCD
-		calculation, and the dashed curve is an empirical fit to the data
-		as discussed in the text.}
-	\label{fig5}
-\end{figure}
-
-\begin{figure}[tb]
-	\includegraphics*[width=\linewidth]{crossSections/pT/pT_s_release}
-	\caption{Energy dependence of the $\langle p_T \rangle$
-		for $J/\psi$ production with proton beam. The curve corresponds to
-		an empirical fit to the data
-		as discussed in the text.}
-	\label{fig6}
-\end{figure}
+most of the systematic uncertainties largely cancel in the 
+cross section ratio. The remaining systematic uncertainties shown in Fig. 4
+have dominant contributions from the uncertainties
+associated with the mass-fitting procedure.
+Also shown in \cref{fig:pdpp} is the $J/\psi$ cross section
+ratio at $x_F \sim 0$ measured by the NA51 collaboration~\cite{abreu1998} with 
+\SI{450}{\GeV} proton beam. 
+Both the SeaQuest and the NA51 data show the cross 
+section ratios for $J/\psi$ production are closer to unity than for 
+the Drell-Yan process~\cite{dove2023}. 
 
 
 The difference between the Drell-Yan and the charmonium
-cross section ratios clearly reflect the different underlying mechanisms in
-these two processes. The Drell-Yan process, dominated by the
-$\bar u u$  annihilation subprocess, leads to the relation
-\begin{align}
-	\sigma(p+d)_{DY}/2\sigma(p+p)_{DY} & \approx &
-	\frac{1}{2} (1+ \bar u_n(x_t)/\bar u_p(x_t)) \nonumber                                        \\
-	                                   & =       & \frac{1}{2} (1 + \bar d_p(x_t)/\bar u_p(x_t)),
-	\label{eq:DY}
-\end{align}
-where $\bar q_{p,n}$ denotes the $\bar q$ distribution in the proton ($p$)
-and neutron ($n$), respectively. \Cref{eq:DY} clearly shows that the Drel-Yan
-cross section ratios are sensitive to the sea-quark flavor asymmetry
-$\bar d(x) / \bar u(x)$. For charmonium production, the dominance of the
-gluon-gluon fusion subprocess at this beam energy implies that
-\begin{align}
-	\sigma(p+d \to J/\psi)/2\sigma(p+p \to J/\psi) \nonumber \\
-	\approx \frac{1}{2} (1+ g_n(x_t)/g_p(x_t)),
-	\label{eq:jpsi}
-\end{align}
+cross section ratios in \cref{fig:pdpp} clearly reflects the different underlying 
+mechanisms in these two processes. The Drell-Yan process, dominated by the
+$q \bar{q}$  annihilation subprocess, leads to the expectation~\cite{dove2023}
+that the cross section ratio is 
+approximatley $\left(1+\bar{d}(x_t)/\bar{u}(x_t)\right)/2$, where $x_t$ is the momentum 
+fraction of the parton in the target proton. 
+For charmonium production, the gluon-gluon fusion 
+subprocess would give a cross section ratio
+as $\left(1+ g_n(x_t)/g_p(x_t)\right)/2$,
 where $g_{p,n}$ refers to the gluon distribution in the proton
-and neutron, respectively. As gluon is an iso-scalar particle, one expects
-$g_p(x) = g_n(x)$ and \cref{eq:jpsi} leads to identical charmonium production cross
-section per nucleon for $p+p$ and $p+p$. This prediction of identical
-per nucleon cross section for $p+p$ and $p+d$ will be modified once the
-contribution from $q \bar q$ annihilation is included, as discussed in the
-next Section.
+or neutron. As gluon is an iso-scalar particle, one expects
+an identical charmonium production cross
+section per nucleon for $p+d$ and $p+p$. This prediction clearly would
+be modified once the contribution from $q \bar{q}$ annihilation 
+subprocess to the charmonium production is included. 
+The red solid curve in Fig. 4, obtained from the NRQCD calculation
+using the NNPDF4.0 proton PDF, is in good agreement with the $J/\psi$
+cross section ratio data. The clear deviation from unity for the calulated
+ratio indicates a sizeable contribution from the $q \bar{q}$ annihilation,
+even though the gluon-gluon fusion remains the more dominant subprocess for
+$J/\psi$ production at this energy. For comparison, the red dashed curve
+in Fig. 4, corresponding to the NLO calculation for the Drell-Yan cross 
+section ratio, gives significantly larger values for the ratio in qualitative
+agreement with the data. 
 
-%\begin{figure}[tb]
-%\includegraphics*[width=\linewidth]{jpsi_fig4.pdf}
-%\caption{Calculation for the $p+d \to J/\Psi$ differential cross
-%section $d\sigma / d x_F$ at 120 GeV in the NLO Color-Evaporation model
-%using CTEQ18NLO parton distribution functions. The dashed and dotted curve 
-%corresponds to the contribution from the $q \bar q$ annihilation and
-%the $g g$ fusion process, respectively. The arrow indicates the mean
-%$x_F$ value for the $J/\Psi$ production in SeaQuest.}
-%\label{fig4}
-%\end{figure}
-
-\todo[author=chleung]{
-	Should we replace this section with NRQCD?
-}
-To compare the measured $p+d / p+p$ cross section ratios for charmonium
-production with theoretical expectation, we have performed calculation
-using the Next-to-Leading order (NLO) Color Evaporation
-Model (CEM)~\cite{fritzsch1977}.
-An important feature of the CEM is that it is essentially parameter-free,
-with only a single parameter that accounts for the probability of a
-heavy quark-antiquark ($\bar Q Q$) pair to hadronize into a specific
-quarkonium bound state. Despite its simplicity, the CEM
-gives a good description of many features of fixed-target $J/\psi$
-cross section data with proton and pion beams~\cite{schuler1996,chang2020},
-including their longitudinal momentum ($x_F$) distributions.
-
-Taking charmonium production as an example, the NLO CEM first
-produces a $\bar c c$ pair via various QCD hard processes at
-the NLO~\cite{mangano1993}.
-For $\bar c c$ pair with an invariant mass $M_{\bar c c}$ smaller than
-the $D \bar D$ open-charm threshold, a
-constant probability $F$, specific for each charmonium state,
-accounts for the hadronization of $\bar c c$ pair into the colorless
-charmonium state.
-
-\todo[author=JCPeng]{
-	We still need to add the discussion on the results of Fig. 3 and Fig. 4
-	after the new figures become available.
-}
-%\begin{figure}[tb]
-%\includegraphics*[width=\linewidth]{jpsi_fig3.pdf}
-%\caption{The $p+d/p+p$ per nucleon cross section ratios for $J/\psi$ and
-%$\psi^\prime$ versus $x_t$. Both the result from the SeaQuest at 120 GeV proton
-%beam energy and that from the NA51 measurement~\cite{NA51} with 450
-%GeV proton are shown.
-%For comparison, the ratios for the Drell-Yan cross sections~\cite{Dove} are
-%also shown. The solid curve is the calculation for the $J/\psi$ cross section
-%ratios at 120 GeV in the NLO CEM model using the CT18NLO PDFs. The dashed
-%curve represents the NLO Drell-Yan cross section ratios calculated with the
-%same PDFs~\cite{Dove}.}
-%\label{fig6}
-%\end{figure}
-\section{Conclusion}
-In summary, the simultaneous measurement of the charmonium
+In summary, the simultaneous measurement of the charmonium 
 production and the Drell-Yan
-dimuons in the SeaQuest experiment allows a direct comparison between
-the $(p+d)/(p+p)$ cross section ratios for these two distinct reactions.
-While the Drell-Yan process proceeds via electromagnetic interaction sensitive
-to the quarks and aniquarks, the charmonium production is a strong interaction
-process sensitive to the gluon contents of the colliding nucleons. These
-different characteristics between the two processes are clearly reflected
-in their different $(p+d)/(p+p)$ cross section ratios. While the ratios for
-the Drell-Yan process is significantly different from unity as a result of
-the flavor asymmetry of the light-quark sea, the charmonium production
-cross section ratios are found to be consistent with unity. This result
-is in qualitative agreement with earlier measurement at higher beam energy
-by the NA51 Collaboration, as well as the $\Upsilon$ production at 800 GeV
-by the E866 Collaboration. A combined analysis of these data is expected
-to provide a sensitive test on the assumption of identical gluon
-distributions in the proton and neutron.
+dimuons in the SeaQuest experiment allows a measurement of
+the cross sections for $J/\psi$ and $\psi^\prime$ in $p+p$ and
+$p+d$ interaction at \SI{120}{\GeV}. The $x_F$ dependence of the
+charmonium production cross sections is well described by
+the NRQCD calculation. However, the absolute $\psi^\prime$ 
+cross section is underestimated by the calculation, suggesting that
+the LDMEs for the $\psi^\prime$ production might be underestimated.
+
+We also present a direct comparison of $\sigma_{pd}/2\sigma_{pp}$
+between $J/\psi$ production and the Drell-Yan process. While the 
+Drell-Yan process proceeds 
+via $q \bar{q}$ annihilation, $J/\psi$ production has contributions from
+both the $q \bar{q}$ annihilation and the $g g$ fusion. The measured
+$\sigma_{pd}/2\sigma_{pp}$ ratios are greater than unity for both the 
+Drell-Yan and $J/\psi$ production, showing that both processes are
+sensitive to the $\bar{d}, \bar{u}$ flavor asymmetry of the proton sea.
+The smaller values of $\sigma_{pd}/2\sigma_{pp}$ for $J/\psi$
+production reflect the dilution due to the additional contribution
+of $g g$ fusion for charmonium production. It would be interesting to
+include the $\sigma_{pd}/2\sigma_{pp}$ $J/\psi$ data in a future
+extraction of the $\bar{d}/ \bar{u}$ asymmetry of the proton.
 
 \bibliography{reference}
-
+ 
 \end{document}
 
