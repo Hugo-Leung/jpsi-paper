@@ -1,12 +1,16 @@
-# $J/\psi$ paper
+# J/psi paper
 To compile, simply use 
 ```
 latexmk 
 ```
 the output files would be written to the `build` directory
 
-The code is also hosted on [Github](https://github.com/Hugo-Leung/jpsi-paper). The git repo can also be found at `/seaquest/users/chleung/paper/jpsi-paper` on the SeaQuet servers
-## file struture
+The code is also hosted on [Github](https://github.com/Hugo-Leung/jpsi-paper).
+
+## Analysis note
+The analysis note can also be found at [jpsi_analysis_note](https://github.com/Hugo-Leung/jpsi_analysis_note)
+
+## file structure
 Figures should be placed under `figures` directory
 
 ## comments
