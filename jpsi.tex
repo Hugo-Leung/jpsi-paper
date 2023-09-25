@@ -1,4 +1,4 @@
-\documentclass[final,5p,times,twocolumn]{elsarticle}
+\documentclass[5p,times,twocolumn]{elsarticle}
 \usepackage[utf8]{inputenc}
 \usepackage{float}
 \usepackage{graphicx}
@@ -13,6 +13,8 @@
 \usepackage[obeyFinal]{todonotes}
 \setuptodonotes{inline}
 \usepackage{multirow}
+\usepackage{lineno}
+\linenumbers
 \graphicspath{{figures/}}
 \DeclareSIUnit\barn{b}
 
@@ -271,7 +273,9 @@ collisions at \SI{120}{\GeV} for different $p_T$ bins.
 The statistical and the systematic uncertainties are also shown.}
   \label{tab:ptcros}
   \begin{center}
+  \scalebox{0.95}{
   \input{table/pT_full_combined.tex}
+  }
 \end{center}
 \end{table*}
 
