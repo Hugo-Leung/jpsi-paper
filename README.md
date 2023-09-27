@@ -18,7 +18,7 @@ Comments in the tex files are handled by [todonotes](https://tug.ctan.org/macros
 ```
 \todo[author={name}]{comment}
 ```
-The background color can also specified by useing the `color=` option.
+The background color can also specified by using the `color=` option.
 
 To denote a missing figure, one can use the following 
 ```
