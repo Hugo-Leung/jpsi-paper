@@ -142,12 +142,14 @@ detector response during the data-taking.
 
 %\section{Data Analysis}
 \begin{figure}[tb]
-\includegraphics*[width=\linewidth]{cs_xF_NNPDF_full.pdf}
+\includegraphics*[width=\linewidth]{cs_xF_NNPDF_CT18_full.pdf}
 \caption{The differential cross
 section per nucleon $d\sigma / d x_F$ for $J/\psi$ and $\psi^\prime$
 production in $p+p$ and $p+d$ interaction at \SI{120}{\GeV}.
 The curves correspond to NRQCD calculation using the LDMEs obtained
-in~\cite{chang2023} and the nucleon PDFs from NNPDF4.0~\cite{ball2022a}.}
+in~\cite{chang2023} and the nucleon PDFs from CT18~\cite{hou2021} and 
+NNPDF4.0~\cite{ball2022a}.}
+\todo{revise caption once style is decided}
 \label{fig:cs_xF}
 \end{figure}
 
@@ -252,7 +254,7 @@ $M$ and $\sqrt{s}$ are the charmonium mass and the hadron-hadron total
 energy, respectively.   
 The charmonium production cross section is obtained as follows
 \begin{equation}
-B d\sigma = \frac{dY}{Acc \cdot Eff \cdot Lum}, 
+d\sigma = \frac{dY}{B\cdot Acc \cdot Eff \cdot Lum}, 
 \label{eq:eq2}
 \end{equation}    
 where the yield $dY$ is the number of $J/\psi$ or $\psi^\prime$ events
@@ -261,7 +263,7 @@ $Eff$ the efficiency for  analysis cuts, $Lum$ the effective
 luminosity including the data-acquisition deadtime, and $B$
 is the branching ratio for decaying into a muon pair. These
 cross section have been evaluated with the branching ratios
-$B\left(J\psi\to\mu^+\mu-\right)=\left(5.961\pm0.033\right)\%$
+$B\left(J/\psi\to\mu^+\mu-\right)=\left(5.961\pm0.033\right)\%$
 and $B\left(\psi'\to\mu^+\mu-\right) = \left(8.0\pm0.6\right)\times10^{-3}$~\cite{workman2022}.
 
 
@@ -276,6 +278,7 @@ The statistical and the systematic uncertainties are also shown.}
   \scalebox{0.95}{
   \input{table/pT_full_combined.tex}
   }
+  \todo{$p_0$ or $\expval{P_T}$}
 \end{center}
 \end{table*}
 
@@ -295,15 +298,16 @@ assumption of isotropic decay angular distribution, and the detector
 efficiencies.
 
 \begin{figure}[tb]
-\includegraphics*[width=\linewidth]{pdpp_xF_NNPDF.pdf}
+\includegraphics*[width=\linewidth]{pdpp_xF_NNPDF_CT18.pdf}
 \caption{The $p+d/p+p$ per nucleon cross section ratios for $J/\psi$
 versus $x_F$ from SeaQuest.
 For comparison, the ratios for the Drell-Yan cross sections~\cite{dove2023} are
-also shown. The solid curve is the calculation for the $J/\psi$ cross section
+also shown. The solid curves are the calculation for the $J/\psi$ cross section
 ratios at \SI{120}{\GeV} in the NRQCD model using the proton PDFs 
-from NNPDF4.0~\cite{ball2022a}.
-The dashed curve represents the NLO Drell-Yan cross section ratios
+from CT18~\cite{hou2021} and NNPDF4.0~\cite{ball2022a}.
+The dashed curves represent the NLO Drell-Yan cross section ratios
 calculated with the same PDFs.}
+\todo{revise caption after style is decided}
 \label{fig:pdpp}
 \end{figure}
 
@@ -324,7 +328,7 @@ $J/\psi$ $d\sigma / d x_F$ data for $p+p$ and $p+d$ are very well
 described by the NRQCD calculation. 
 For the $\psi^\prime$ production data, the shape of $x_F$ 
 distribution is in reasonable agreement with NRQCD, but the 
-magnitude of the calculated cross section is lower than the data.
+magnitude of the calculated cross section is lower than the data. \todo{comment on comparsion of CT18 and NNPDF4.0}
 This suggests that the LDMEs for the $\psi^\prime$ production
 might not be well determined from relatively sparse existing 
 $\psi^\prime$ data. Thus, the 
@@ -339,7 +343,11 @@ from the NRQCD to evaluate the spectrometer acceptance for $J/\psi$
 and $\psi^\prime$. These $p_T$ distributions are fitted with
 the parametrization $d\sigma/dp_T^2 = c \left(1+p_T^2/p_0^2\right)^{-6}$~\cite{kaplan1978}
 and the results of the fits are shown in \cref{fig:cs_pT}.
-The values of $p_0$ are also listed in \cref{tab:ptcros}, 
+The $\expval{P_T}$ can be expressed as 
+\begin{equation}
+  \expval{P_T}=\frac{35\pi p_0}{256}.
+\end{equation}
+And the values of $\expval{P_T}$ are also listed in \cref{tab:ptcros}, 
 showing very 
 similar values for $p+p$ and $p+d$, as well as for $J/\psi$ 
 and $\psi^\prime$.  
@@ -378,7 +386,8 @@ be modified once the contribution from $q \bar{q}$ annihilation
 subprocess to the charmonium production is included. 
 The red solid curve in \cref{fig:pdpp}, obtained from the NRQCD calculation
 using the NNPDF4.0 proton PDF, is in good agreement with the $J/\psi$
-cross section ratio data. The clear deviation from unity for the calculated
+cross section ratio data. \todo{compare CT18 and NNPDF4.0 here. Should we also mention the valence quark ratio?}
+The clear deviation from unity for the calculated
 ratio indicates a sizeable contribution from the $q \bar{q}$ annihilation,
 even though the gluon-gluon fusion remains important for $J/\psi$ production
 at low $x_F$. For comparison, the red dashed curve
