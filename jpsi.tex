@@ -119,7 +119,7 @@ was placed in the beam to record the instantaneous proton intensity for
 each 1-ns long RF bucket at \SI{53}{\MHz} repetition rate.  
 
 \begin{figure}[tb]
-\includegraphics*[width=\linewidth]{massfit_LD2.pdf}
+\includegraphics*[width=\linewidth]{massfit_run56_LD2.pdf}
 \caption{Dimuon mass distribution for events collected 
 on liquid deuterium target for the second data set.
 The data points (solid squares) are
@@ -291,7 +291,7 @@ The statistical and the systematic uncertainties are also shown.}
 
 \begin{figure}[tb]
   \includegraphics[width=\linewidth]{pT_s_paper.pdf}
-  \caption{The extracted $\expval{P_T}$ for $p+p\to J/\psi$ from SeaQuest compared
+  \caption{The extracted $\expval{P_T^2}$ for $p+p\to J/\psi$ from SeaQuest compared
     to other experiments at different $\sqrt{s}$.}
   \label{fig:pT_s}
 \end{figure}
@@ -309,6 +309,11 @@ Other systematic errors arise from the uncertainty of the fitting
 of the mass distributions, the form of the $p_T$ dependence, the
 assumption of isotropic decay angular distribution, and the detector 
 efficiencies.
+
+The ratio of $\sigma_{\psi'}/\sigma_{J/\psi}$ as a function of $x_F$ is
+shown in \Cref{fig:psi_ratio}. The measured ratio increases at higher $x_F$,
+this is primarily due to the increased importance of quark-antiquark annihilation
+in $\psi'$ production. This behavior is also seen in the NRQCD calculations.
 
 \begin{figure}[tb]
 \includegraphics*[width=\linewidth]{pdpp_xF_NNPDF_CT18.pdf}
@@ -356,14 +361,23 @@ from the NRQCD to evaluate the spectrometer acceptance for $J/\psi$
 and $\psi^\prime$. These $p_T$ distributions are fitted with
 the parametrization $d\sigma/dp_T^2 = c \left(1+p_T^2/p_0^2\right)^{-6}$~\cite{kaplan1978}
 and the results of the fits are shown in \cref{fig:cs_pT}.
-The $\expval{P_T}$ can be expressed as 
+The $\expval{P_T}$ and $\expval{P_T^2}$ can be expressed as 
 \begin{equation}
-  \expval{P_T}=\frac{35\pi p_0}{256}.
+  \expval{P_T}=\frac{35\pi p_0}{256},\quad
+  \expval{P_T^2}=\frac{p^2_0}{4}.
 \end{equation}
-And the values of $\expval{P_T}$ are also listed in \cref{tab:ptcros}, 
+And the values of $\expval{P^2_T}$ are also listed in \cref{tab:ptcros}, 
 showing very 
 similar values for $p+p$ and $p+d$, as well as for $J/\psi$ 
 and $\psi^\prime$.  
+
+The extracted $\expval{P_T^2}$ for $p+p\to J/\psi$ is compared with
+results from NA3~\cite{badier1983}, NA51~\cite{drapier1998}, ISR~\cite{clark1978}
+and PHENIX~\cite{acharya2020} in \cref{fig:pT_s}. The $\expval{P_T^2}$ follows an
+increasing pattern versus $\sqrt{s}$ over a wide range of energies.
+A linear fit versus the log of the center of mass energy describes
+the general trend, but some variation is expected due to the differing
+rapidity range of the measurements.
 
 The $\sigma_{pd}/2\sigma_{pp}$ $J/\psi$ cross section ratios versus $x_F$ 
 are shown in \cref{fig:pdpp}.
@@ -379,7 +393,8 @@ ratio at $x_F \sim 0$ measured by the NA51 collaboration~\cite{abreu1998} with
 Both the SeaQuest and the NA51 data show that the cross 
 section ratios for $J/\psi$ production are greater to unity.
 
-
+The $J/\psi$ cross section ratio is also compared with the 
+Drell-Yan process~\cite{dove2023} in \cref{fig:pdpp}.
 The difference between the Drell-Yan and the charmonium
 cross section ratios in \cref{fig:pdpp} clearly reflects the different underlying 
 mechanisms in these two processes. The Drell-Yan process, dominated by the
