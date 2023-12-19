@@ -149,10 +149,8 @@ section per nucleon $d\sigma / d x_F$ for $J/\psi$ and $\psi^\prime$
 production in $p+p$ and $p+d$ interaction at \SI{120}{\GeV}.
 The curves correspond to NRQCD calculation using the LDMEs obtained
 in~\cite{chang2023} and the nucleon PDFs from CT18~\cite{hou2021} and 
-NNPDF4.0~\cite{ball2022a}.}
+NNPDF4.0~\cite{ball2022a}. The error bands indicate 68\% confidence level from the PDFs.}
 \todo{revise caption once style is decided}
-\todo[author=Jen-Chieh]{The CT18 calculation is for 90\% CI, but NNPDF calculation is for 68\% CI.
-  We need to mention this, or scale the CT18 error band to 68\% CI.}
 \label{fig:cs_xF}
 \end{figure}
 
@@ -160,8 +158,7 @@ NNPDF4.0~\cite{ball2022a}.}
   \includegraphics[width=\linewidth]{ratio_xF.pdf}
   \caption{The ratio of $\sigma_{\psi'}/\sigma_{J/\psi}$ in $p+p$ and $p+d$
   interactions at \SI{120}{\GeV}. The curves correspond to NRQCD calculation
-  using CT18 and NNPDF4.0.}
-  \todo[author=Jen-Chieh]{see comment on \cref{fig:cs_xF}.}
+  using CT18 and NNPDF4.0. The error bands indicate 68\% confidence level from the PDFs.}
   \label{fig:psi_ratio}
 \end{figure}
 
@@ -322,7 +319,8 @@ also shown. The solid curves are the calculation for the $J/\psi$ cross section
 ratios at \SI{120}{\GeV} in the NRQCD model using the proton PDFs 
 from CT18~\cite{hou2021} and NNPDF4.0~\cite{ball2022a}.
 The dashed curves represent the NLO Drell-Yan cross section ratios
-calculated with the same PDFs.}
+calculated with the same PDFs.
+The error bands indicate 68\% confidence level from the PDFs.}
 \todo{revise caption after style is decided}
 \label{fig:pdpp}
 \end{figure}
@@ -355,20 +353,19 @@ increasing importance of the $q \bar q$ annihilation process for $\psi^\prime$
 production. This implies that the $\psi^\prime$ production
 is more analogous to the Drell-Yan process, which is dominated by the quark-antiquark
 annihilation process.
-\todo{comment on comparsion of CT18 and NNPDF4.0}
 
 The $p_T$ dependence of the $J/\psi$ and $\psi^\prime$
-cross sections is shown in \cref{fig:cs_pT} and listed in \cref{tab:ptcros}.
+cross sections is shown in \cref{fig:cs_pT} and listed in \cref{tab:ptcros}
 for $p+p$ and $p+d$. The $d \sigma / d p_T^2$ differential
 cross sections are obtained by using the $x_F$ distribution obtained 
 from the NRQCD to evaluate the spectrometer acceptance for $J/\psi$ 
 and $\psi^\prime$. These $p_T$ distributions are fitted with
 the parametrization $d\sigma/dp_T^2 = c \left(1+p_T^2/p_0^2\right)^{-6}$~\cite{kaplan1978}
 and the results of the fits are shown in \cref{fig:cs_pT}.
-The $\expval{P_T}$ and $\expval{P_T^2}$ can be expressed as 
+The $\expval{p_T}$ and $\expval{p_T^2}$ can be expressed as 
 \begin{equation}
-  \expval{P_T}=\frac{35\pi p_0}{256},\quad
-  \expval{P_T^2}=\frac{p^2_0}{4}.
+  \expval{p_T}=\frac{35\pi p_0}{256},\quad
+  \expval{p_T^2}=\frac{p^2_0}{4}.
 \end{equation}
 And the values of $\expval{P^2_T}$ are also listed in \cref{tab:ptcros}, 
 showing very 
@@ -379,9 +376,17 @@ The extracted $\expval{P_T^2}$ for $p+p\to J/\psi$ is compared with
 results from NA3~\cite{badier1983}, NA51~\cite{drapier1998}, ISR~\cite{clark1978}
 and PHENIX~\cite{acharya2020} in \cref{fig:pT_s}. The $\expval{P_T^2}$ follows an
 increasing pattern versus $\sqrt{s}$ over a wide range of energies.
-A linear fit versus the log of the center of mass energy describes
-the general trend, but some variation is expected due to the differing
-rapidity range of the measurements.
+A linear fit versus the log of the center of mass energy,
+\begin{equation}
+  \expval{p_T^2} = a \ln\left(\sqrt{s}/b\right),
+\end{equation}
+with
+\begin{equation}
+  a=1.069\pm0.049,\quad b=6.25\pm0.44,
+\end{equation}
+describes the general trend. Some variation is expected due to the differing
+rapidity range of the measurements, as shown in previous fixed-target $J/\psi$
+production measurements~\cite{biino1987}.
 
 The $\sigma_{pd}/2\sigma_{pp}$ $J/\psi$ cross section ratios versus $x_F$ 
 are shown in \cref{fig:pdpp}.
@@ -395,9 +400,9 @@ Also shown in \cref{fig:pdpp} is the $J/\psi$ cross section
 ratio at $x_F \sim 0$ measured by the NA51 collaboration~\cite{abreu1998} with 
 \SI{450}{\GeV} proton beam. 
 Both the SeaQuest and the NA51 data show that the cross 
-section ratios for $J/\psi$ production are greater to unity.
+section ratios for $J/\psi$ production are greater than unity.
 
-The $J/\psi$ cross section ratio is also compared with the 
+The $\sigma_{pd}/2\sigma_{pp}$ cross section ratio for $J/\psi$ production is also compared with the 
 Drell-Yan process~\cite{dove2023} in \cref{fig:pdpp}.
 The difference between the Drell-Yan and the charmonium
 cross section ratios in \cref{fig:pdpp} clearly reflects the different underlying 
@@ -415,11 +420,15 @@ an identical charmonium production cross
 section per nucleon for $p+d$ and $p+p$. This prediction clearly would
 be modified once the contribution from $q \bar{q}$ annihilation 
 subprocess to the charmonium production is included. 
+It should also be noted as the strong interaction is insensitive to the charge
+of the quarks, the relative weighting between $u\bar{u}$ and $d\bar{d}$ is different
+between charmonium production and the Drell-Yan process.
 The red solid curve in \cref{fig:pdpp}, obtained from the NRQCD calculation
 using the NNPDF4.0 proton PDF, is in good agreement with the $J/\psi$
-cross section ratio data. \todo{compare CT18 and NNPDF4.0 here. Should we also mention the valence quark ratio?}
+cross section ratio data. 
 The clear deviation from unity for the calculated
-ratio indicates a sizeable contribution from the $q \bar{q}$ annihilation,
+ratio indicates a sizeable contribution from the $q \bar{q}$ annihilation
+at the large $x_F$ region,
 even though the gluon-gluon fusion remains important for $J/\psi$ production
 at low $x_F$. For comparison, the red dashed curve
 in \cref{fig:pdpp}, corresponding to the NLO calculation for the Drell-Yan cross 
@@ -430,7 +439,12 @@ In summary, the SeaQuest experiment allows a measurement of
 the cross sections for $J/\psi$ and $\psi^\prime$ in $p+p$ and
 $p+d$ interaction at \SI{120}{\GeV}. The $x_F$ dependence of the
 $J/\psi$ and $\psi'$ production cross sections is well described by
-the NRQCD calculation.
+the NRQCD calculation. The $\sigma_{\psi'}/\sigma_{J/\psi}$ ratio
+is also shown. The measured ratio increases as $x_F$ increases, indicating
+the increasing importance of $q\bar{q}$ annihilation in $\psi'$ production.
+The $p_T$ dependence is also reported. The extracted $\expval{p_T^2}$ from
+this measurement follows an increasing pattern versus $\sqrt{s}$ established
+by data over a wider range of energies.
 
 We also present a direct comparison of $\sigma_{pd}/2\sigma_{pp}$
 between $J/\psi$ production and the Drell-Yan process. While the 
