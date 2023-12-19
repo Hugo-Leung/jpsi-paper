@@ -23,8 +23,8 @@
 
 \begin{document}
 
-\title{Measurement of $J/\psi$ and $\psi^\prime$ production in $p+p$ and
-$p+d$ interactions at \SI{120}{\GeV}}
+\title{Measurement of \texorpdfstring{$J/\psi$}{J/psi} and \texorpdfstring{$\psi^\prime$}{psi'} production
+in \texorpdfstring{$p+p$}{p+p} and \texorpdfstring{$p+d$}{p+d} interactions at \texorpdfstring{\SI{120}{\GeV}}{120~GeV}}
 \input{author}
 
 \date{\today}
@@ -32,17 +32,19 @@ $p+d$ interactions at \SI{120}{\GeV}}
 \begin{abstract}
 We report the $p+p$ and  $p+d$ differential cross sections
 for $J/\psi$ and $\psi^\prime$ production at \SI{120}{\GeV} covering the forward
-rapidity region of $0.4 < x_F <0.95$. Theoretical calculations based
-on the NRQCD framework are in excellent agreement with the $J/\psi$ and 
-$\psi^\prime$ cross sections. 
-The $\sigma_{pd}/2\sigma_{pp}$ 
-cross section ratios are observed to be significantly different for the
-Drell-Yan process and $J/\psi$ production, reflecting their different 
-production mechanisms.
-We find that the $\sigma_{pd}/2\sigma_{pp}$
-ratios for $J/\psi$ production at the forward $x_F$ region 
-are sensitive to the $\bar d / \bar u$ flavor asymmetry of the proton
-sea, analogous to the Drell-Yan process.
+rapidity region of $0.5 < x_F <0.9$. The measured cross sections are in good
+agreement with theoretical calculations based on the Nonrelativistic QCD (NRQCD)
+using the Long Distance Matrix Elements (LDMEs) deduced from a recent global analysis
+of proton- and pion-induced charmonium production data. The $\sigma_{\psi^\prime} / \sigma_{J/\psi}$
+cross section ratios are found to increase as rapidity ($x_F$) increases, indicating that the
+$q \bar{q}$ annihilation process has larger contributions to the $\psi^\prime$ production
+than the $J/\psi$ production. The $\sigma_{pd}/2\sigma_{pp}$ cross section ratios are
+observed to be significantly different for the Drell-Yan process and $J/\psi$ production,
+reflecting their different production mechanisms. We find that the $\sigma_{pd}/2\sigma_{pp}$
+ratios for $J/\psi$ production at the forward $x_F$ region are sensitive to the
+$\bar{d}/ \bar{u}$ flavor asymmetry of the proton sea, analogous to the Drell-Yan process.
+The $p_T$ distributions for $J/\psi$ and $\psi^\prime$ production are also presented and
+compared with data collected at higher energies.
 \end{abstract}
 
 \maketitle
@@ -76,21 +78,20 @@ production is expected
 to be sensitive to the ratio of the gluon distributions in the proton 
 and neutron, as well as the $\bar{d}/ \bar{u}$ ratio in the proton~\cite{peng1995}.
 
-If quark-antiquark annihilation is the dominant process for charmonium
-production, the $\sigma_{pd}/2\sigma_{pp}$ ratio would provide an
+If quark-antiquark annihilation is an important subprocess for charmonium
+production, then the $\sigma_{pd}/2\sigma_{pp}$ ratio would provide an
 independent measurement of the $\bar{d}/ \bar{u}$ flavor asymmetry in the
-proton~\cite{peng1995}, complementary to the Drell-Yan process.
-On the other hand, if gluon-gluon fusion is the dominant process, the
-$\sigma_{pd}/2\sigma_{pp}$ ratio could probe the relative gluon content
+proton~\cite{peng1995}, analogous to the Drell-Yan process.
+On the other hand, the gluon-gluon fusion subprocess would allow the
+$\sigma_{pd}/2\sigma_{pp}$ ratio to probe the relative gluon content
 in the proton and neutron, providing a test of the charge symmetry (CS)
 at the partonic level~\cite{piller1996}. The CS operation interchanges
 the up and down quarks, and it also interchanges proton and neutron.
+Since gluon is an iso-scalar particle, CS requires that the gluon distributions
+in the proton and neutron are identical. 
 Violation of CS is predicted at both the hadronic~\cite{stephenson2003,opper2003} 
-and the
-partonic~\cite{londergan2010} levels. Since gluon is an iso-scalar particle, CS
-requires that the gluon distributions in the proton and neutron
-are identical. A measurement of the
-gluon contents in proton and neutron could test CS at
+and the partonic~\cite{londergan2010} levels.
+A measurement of the gluon contents in proton and neutron could test CS at
 the partonic level~\cite{piller1996,zhu2008,lansberg2012}.
 
 While proton-induced charmonium production is often dominated
@@ -99,10 +100,10 @@ quark-antiquark annihilation process could also contribute significantly.
 The relative importance of these two
 processes depends on the beam energy and on the
 rapidity ($x_F$) of the charmonium~\cite{peng1995}.
-The NA51 Collaboration reported a measurement of the $p+p$ and $p+d$
+The NA51 collaboration reported a measurement of the $p+p$ and $p+d$
 cross sections for charmonium production at \SI{450}{\GeV} at a single value of
 rapidity ($x_F \sim 0$)~\cite{abreu1998}. The SeaQuest measurement covers a
-broader kinematic range of $0.4 < x_F < 0.95$ at a lower beam energy of
+broader kinematic range of $0.5 < x_F < 0.9$ at a lower beam energy of
 \SI{120}{\GeV}. These two measurements can provide complementary information.
 
 The SeaQuest experiment was performed using a \SI{120}{\GeV} proton beam from the 
@@ -138,7 +139,7 @@ a muon pair originating from the target. Various diagnostic triggers
 are also implemented. In particular, the ``single-muon" trigger 
 is used to evaluate the accidental dimuon
 background, and the ``random" trigger samples the
-detector response during the data-taking periods.
+detector response throughout the data-taking periods.
 
 %\section{Data Analysis}
 \begin{figure}[tb]
@@ -150,6 +151,8 @@ The curves correspond to NRQCD calculation using the LDMEs obtained
 in~\cite{chang2023} and the nucleon PDFs from CT18~\cite{hou2021} and 
 NNPDF4.0~\cite{ball2022a}.}
 \todo{revise caption once style is decided}
+\todo[author=Jen-Chieh]{The CT18 calculation is for 90\% CI, but NNPDF calculation is for 68\% CI.
+  We need to mention this, or scale the CT18 error band to 68\% CI.}
 \label{fig:cs_xF}
 \end{figure}
 
@@ -158,6 +161,7 @@ NNPDF4.0~\cite{ball2022a}.}
   \caption{The ratio of $\sigma_{\psi'}/\sigma_{J/\psi}$ in $p+p$ and $p+d$
   interactions at \SI{120}{\GeV}. The curves correspond to NRQCD calculation
   using CT18 and NNPDF4.0.}
+  \todo[author=Jen-Chieh]{see comment on \cref{fig:cs_xF}.}
   \label{fig:psi_ratio}
 \end{figure}
 
@@ -206,13 +210,13 @@ $\psi^\prime$, the dimuon mass spectrum is fitted by
 including several components. First, 
 data collected with the empty target flask
 are analyzed to determine the background originating 
-from sources other than the liquid. Second, Monte-Carlo (M-C) simulation 
-based on 
-GEANT4 is performed to obtain the expected line shapes of the $J/\psi$ 
+from sources other than the liquid.
+Second, GEANT4 based Monte-Carlo (M-C) simulation  
+is performed to obtain the expected line shapes of the $J/\psi$ 
 and $\psi^\prime$ resonances. The ``clean" 
 dimuon events are then embedded with additional hits in the detectors 
 using data collected with the ``random" trigger. This
-procedure accounts for the spectrometer responses to background hits.
+procedure accounts for the spectrometer response to background hits.
 Third, dimuons from the Drell-Yan process are simulated using 
 next-to-leading order
 calculation~\cite{catani2009} with the CT14 parton 
@@ -233,7 +237,7 @@ The data are well described as the sum of various
 components. The adequacy of this approach is further validated by the excellent
 agreement between this method~\cite{dove2023} and an independent 
 intensity-extrapolation method~\cite{dove2021} for the extracted 
-Drell-Yan $\sigma_{pd}/2\sigma_{pp}$ Drell-Yan cross section ratios.
+$\sigma_{pd}/2\sigma_{pp}$ Drell-Yan cross section ratios.
 
 \begin{table*}
   \caption{The differential cross sections per nucleon, $d\sigma/dx_F$
@@ -269,8 +273,7 @@ where the yield $dY$ is the number of $J/\psi$ or $\psi^\prime$ events
 for each $x_F$ or $p_T$ bin, $Acc$ the spectrometer acceptance, 
 $Eff$ the efficiency for  analysis cuts, $Lum$ the effective 
 luminosity including the data-acquisition deadtime, and $B$
-the branching ratio for decaying into a muon pair. The
-cross sections have been evaluated using the branching ratios
+the branching ratio for decaying into a muon pair. We use
 $B\left(J/\psi\to\mu^+\mu^-\right)=\left(5.961\pm0.033\right)\%$
 and $B\left(\psi'\to\mu^+\mu^-\right) = \left(8.0\pm0.6\right)\times10^{-3}$~\cite{workman2022}.
 
@@ -301,7 +304,7 @@ $\psi^\prime$ production cross sections in $p+p$ and $p+d$ collisions
 is shown in 
 \cref{fig:cs_xF} and listed
 in \cref{tab:xfcros}. The $d\sigma/ d x_F$ differential cross sections are
-obtained from the acceptance calculation using a $p_T$ distribution 
+obtained with an acceptance calculation using a $p_T$ distribution 
 which best fits the data. The systematic uncertainties
 include an overall normalization
 uncertainty, common to both $p+p$ and $p+d$ cross sections.
@@ -309,11 +312,6 @@ Other systematic errors arise from the uncertainty of the fitting
 of the mass distributions, the form of the $p_T$ dependence, the
 assumption of isotropic decay angular distribution, and the detector 
 efficiencies.
-
-The ratio of $\sigma_{\psi'}/\sigma_{J/\psi}$ as a function of $x_F$ is
-shown in \Cref{fig:psi_ratio}. The measured ratio increases at higher $x_F$,
-this is primarily due to the increased importance of quark-antiquark annihilation
-in $\psi'$ production. This behavior is also seen in the NRQCD calculations.
 
 \begin{figure}[tb]
 \includegraphics*[width=\linewidth]{pdpp_xF_NNPDF_CT18.pdf}
@@ -342,16 +340,22 @@ long-distance matrix elements (LDMEs), assumed to be universal
 and fixed by the experimental data~\cite{beneke1996}. The LDMEs 
 are taken from a recent global fit to fixed-target $J/\psi$ and
 $\psi^\prime$ production data~\cite{chang2023}. \Cref{fig:cs_xF} shows that the
-$J/\psi$ $d\sigma / d x_F$ data for $p+p$ and $p+d$ are very well 
-described by the NRQCD calculation. 
-For the $\psi^\prime$ production data, the shape of $x_F$ 
-distribution is in reasonable agreement with NRQCD, but the 
-magnitude of the calculated cross section is lower than the data. \todo{comment on comparsion of CT18 and NNPDF4.0}
-This suggests that the LDMEs for the $\psi^\prime$ production
-might not be well determined from relatively sparse existing 
-$\psi^\prime$ data. Thus, the 
-data from this measurement could further
-constrain the LDMEs for $\psi^\prime$ production in future global analyses.
+$d\sigma / d x_F$ data for $p+p$ and $p+d$ are very well 
+described by the NRQCD calculation using CT18~\cite{hou2021}. 
+The ratio of $\sigma_{\psi'}/\sigma_{J/\psi}$ as a function of $x_F$ is
+shown in \cref{fig:psi_ratio}. The measured ratio is found to increase
+as $x_F$ increases, suggesting a broader $x_F$ distribution for $\psi^\prime$
+production than for $J/\psi$ production. This behavior is well described
+by the NRQCD calculations as shown in \cref{fig:psi_ratio}. Since the valence
+quark in the proton has a much broader $x$ distribution than the gluon, one
+expects the $q \bar q$ annihilation process would give a broader $x_F$
+distribution than the gluon-gluon fusion process. Therefore, the broader
+$x_F$ distribution for $\psi^\prime$ production is attributed to the
+increasing importance of the $q \bar q$ annihilation process for $\psi^\prime$
+production. This implies that the $\psi^\prime$ production
+is more analogous to the Drell-Yan process, which is dominated by the quark-antiquark
+annihilation process.
+\todo{comment on comparsion of CT18 and NNPDF4.0}
 
 The $p_T$ dependence of the $J/\psi$ and $\psi^\prime$
 cross sections is shown in \cref{fig:cs_pT} and listed in \cref{tab:ptcros}.
