@@ -26,6 +26,7 @@
 build/
 diff/ 
 comments/
+backup/
 
 ## Bibliography auxiliary files (bibtex/biblatex/biber):
 *.bbl
