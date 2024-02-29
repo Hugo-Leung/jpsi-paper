@@ -14,12 +14,17 @@
 \setuptodonotes{inline}
 \usepackage{multirow}
 \usepackage{lineno}
+\usepackage{orcidlink}
 \linenumbers
 \graphicspath{{figures/}}
 \DeclareSIUnit\barn{b}
 
 \captionsetup{justification=raggedright,singlelinecheck=false}
 \journal{Physics Letters B}
+\pdfstringdefDisableCommands{%
+  \def\,{}%
+  \def\fnref#1{}%
+}
 
 \begin{document}
 
