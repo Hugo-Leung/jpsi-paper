@@ -8,7 +8,7 @@
 \usepackage{subcaption}
 \usepackage[separate-uncertainty=true]{siunitx}
 \usepackage{physics}
-\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks]{hyperref}
 \usepackage[capitalize]{cleveref}
 \usepackage[obeyFinal]{todonotes}
 \setuptodonotes{inline}
@@ -16,6 +16,7 @@
 \usepackage{orcidlink}
 \usepackage{adjustbox}
 \usepackage{lineno}
+\biboptions{sort&compress}
 \linenumbers
 \graphicspath{{figures/}}
 \DeclareSIUnit\barn{b}
@@ -54,7 +55,6 @@
 \end{abstract}
 
 \maketitle
-
 %\section{Introduction}
 
 The SeaQuest experiment at Fermilab measures high-mass dimuons
@@ -339,8 +339,8 @@ More discussion on the systematic uncertainties can be found in Ref.~\cite{leung
 	\caption{The $\sigma_{pd}/2\sigma_{pp}$ cross section ratios for $J/\psi$ (red circle)
 		and $\psi'$ (blue square) versus $x_F$ from SeaQuest.
 		The inner (outer) error bars represent the statistical (total) uncertainties. 
-		For comparison, the ratios for the Drell-Yan cross sections~\cite{dove2023},
-		as well as the ratio for $J/\psi$ measured by NA51~\cite{abreu1998}  are
+		For comparison, the ratio for $J/\psi$ measured by NA51~\cite{abreu1998},
+		as well as the ratios for the Drell-Yan cross sections by SeaQuest~\cite{dove2023} are
 		also shown. The solid (dashed) curve is the calculation for the $J/\psi$  ($\psi'$) cross section
 		ratios at \SI{120}{\GeV} in the NRQCD model using the proton PDF
 		from NNPDF4.0~\cite{ball2022a}.
@@ -378,13 +378,13 @@ distribution than the gluon-gluon fusion process. Therefore, the broader
 $x_F$ distribution for $\psi^\prime$ production is attributed to the
 increasing importance of the $q \bar q$ annihilation process for $\psi^\prime$
 production. This implies that the $\psi^\prime$ production
-is more analogous to the Drell-Yan process, which is dominated by the quark-antiquark
+is more analogous to the Drell-Yan process, which is dominated by the $q\bar{q}$
 annihilation process.
-\Cref{fig:NRQCD_process} shows the individual contribution from the quark-antiquark annihilation
-and gluon fusion processes to the $J\psi$ and $\psi'$ production in $p+p$ collision calculated
+\Cref{fig:NRQCD_process} shows the individual contribution from the $q\bar{q}$ annihilation
+and gluon fusion processes to the $J/\psi$ and $\psi'$ production in $p+p$ collision calculated
 in NRQCD using NNPDF4.0 PDFs.
-At $x_F\leq 0.6$, the gluon fusion process is more important than quark-antiquark annihilation for $J/\psi$ production.
-In contrast, the $\psi'$ production is dominated by gluon fusion process for the entire $x_F$ range.
+At $x_F\leq 0.6$, the gluon fusion process is more important than $q\bar{q}$ annihilation for $J/\psi$ production.
+In contrast, the $\psi'$ production is dominated by $q\bar{q}$ annihilation process for the entire $x_F$ range.
 Similar behavior was also observed for pion-induced $J/\psi$ and $\psi'$ production data~\cite{heinrich1991}.
 
 The $p_T$ dependence of the $J/\psi$ and $\psi^\prime$
@@ -400,7 +400,7 @@ The $\expval{p_T}$ and $\expval{p_T^2}$ can be expressed as
 	\expval{p_T}=\frac{35\pi p_0}{256},\quad
 	\expval{p_T^2}=\frac{p^2_0}{4}.
 \end{equation}
-And the values of $\expval{P^2_T}$ are also listed in \cref{tab:ptcros},
+And the values of $\expval{p^2_T}$ are also listed in \cref{tab:ptcros},
 showing very
 similar values for $p+p$ and $p+d$, as well as for $J/\psi$
 and $\psi^\prime$.
@@ -409,7 +409,7 @@ The extracted $\expval{p_T^2}$ for $p+p\to J/\psi$ is compared with
 results from NA3~\cite{badier1983}, NA51~\cite{drapier1998}, ISR~\cite{clark1978}
 and PHENIX~\cite{acharya2020} in \cref{fig:pT_s}. The $\expval{p_T^2}$
 increases logarithmically as $\sqrt{s}$ increases over a wide range of energies.
-A linear fit versus the log of the center of mass energy, adapted from Ref.~\cite{acharya2020},
+A linear fit versus the log of the center-of-mass energy, adapted from Ref.~\cite{acharya2020},
 \begin{equation}
 	\expval{p_T^2} = a \ln\left(\sqrt{s}/b\right),
 \end{equation}
