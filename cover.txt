@@ -1,0 +1,32 @@
+Dear Editor:
+
+We are submitting a paper titled
+"Measurement of J/ψ and ψ(2S) production in p+p and p+d interactions at 120 GeV"
+for publication in Physics Letter B.
+
+In this paper, we present the measured J/ψ and ψ(2S) production cross sections
+in p+p and p+d interactions from the SeaQuest experiment. 
+By measuring the ratio of ψ(2S) over J/ψ,
+we were able to show the difference in the production mechanism behind the two charmonium states.
+In particular, we found the quark-antiquark annihilation process to be more important in ψ(2S) production. 
+This interpretation is well supported by NRQCD calculations.
+We have also measured the transverse momentum distribution of the charmonium states,
+and compared with existing data over a wide range of center-of-mass energies. 
+This paper could be of interest to a broad readership.
+
+We would like to suggest the following potential referees,
+who are experts on this subject:
+
+1) Dr. Zein-Eddine Meziani, Argonne National Laboratory
+
+2) Dr. Jianwei Qiu, Thomas Jefferson National Laboratory
+
+3) Dr. Ramona Vogt, Lawrence Berkeley National Laboratory
+
+We confirm that this manuscript has not been published elsewhere and is not under consideration by another journal.
+All authors have approved the manuscript and agree with its submission to Physics Letter B.
+Thank you for your consideration.
+
+Sincerely, 
+Ching Him Leung 
+on behalf of the SeaQuest collaboration 
