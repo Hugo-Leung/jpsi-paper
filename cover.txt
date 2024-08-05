@@ -7,11 +7,13 @@ for publication in Physics Letter B.
 In this paper, we present the measured J/ψ and ψ(2S) production cross sections
 in p+p and p+d interactions from the SeaQuest experiment. 
 By measuring the ratio of ψ(2S) over J/ψ,
-we were able to show the difference in the production mechanism behind the two charmonium states.
-In particular, we found the quark-antiquark annihilation process to be more important in ψ(2S) production. 
+we are able to show the difference in the production mechanism behind the two charmonium states.
+In particular, we find that the quark-antiquark annihilation process to be more important in ψ(2S) production. 
 This interpretation is well supported by NRQCD calculations.
 We have also measured the transverse momentum distribution of the charmonium states,
 and compared with existing data over a wide range of center-of-mass energies. 
+A direct comparison of deuterium over hydrogen cross section ratio between the Drell-Yan and charmonium production is also presented,
+which shows that the charmonium production can be sensitive to the light sea-quark asymmetry at forward x_F.  
 This paper could be of interest to a broad readership.
 
 We would like to suggest the following potential referees,
