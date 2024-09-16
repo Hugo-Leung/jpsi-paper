@@ -15,10 +15,10 @@
 \usepackage{multirow}
 \usepackage{orcidlink}
 \usepackage{adjustbox}
-\usepackage{lineno}
+%\usepackage{lineno}
 \usepackage{cmap}
 \biboptions{sort&compress}
-\linenumbers
+%\linenumbers
 \graphicspath{{figures/}}
 \DeclareSIUnit\barn{b}
 
@@ -108,11 +108,11 @@ quark-antiquark annihilation process could also contribute significantly.
 The relative importance of these two
 processes depends on the beam energy and on the
 $x$-Feynman ($x_F$) (see \cref{eq:eq1}) of the charmonium~\cite{peng1995},
-and can be calculated using various production model:
+and can be calculated using various production models:
 color evaporation model (CEM)~\cite{einhorn1975,fritzsch1977,halzen1977}, color singlet model (CSM)~\cite{chang1980},
 and nonrelativistic QCD (NRQCD)~\cite{bodwin1995}.
-These various models could predict different  relative importance of the different subprocesses~\cite{vogt2000}.
-In this paper, we would mainly focus on the comparison with NRQCD, with the comparison with CEM shown in the supplemental material.
+These various models predict different  relative importance of the different subprocesses~\cite{vogt2000}.
+In this paper, we mainly focus on the comparison with NRQCD, with the comparison with CEM shown in the Supplemental Material.
 
 The NA51 collaboration reported a measurement of the $p+p$ and $p+d$
 cross sections for charmonium production at \SI{450}{\GeV} at a single value of
@@ -330,7 +330,10 @@ The $x_F$ dependence of the $J/\psi$ and
 $\psi\left(2S\right)$ production cross sections in $p+p$ and $p+d$ collisions
 is shown in
 \cref{fig:cs_xF} and listed
-in \cref{tab:xfcros}. The $d\sigma/ d x_F$ differential cross sections are
+in \cref{tab:xfcros}. 
+In this and the subsequent figures, the horizontal error bars represent the bin width,
+and the data points are positioned on the ordinate at the mean value for the events in the bin.
+The $d\sigma/ d x_F$ differential cross sections are
 obtained with an acceptance calculation using a $p_T$ distribution
 which best fits the data. The systematic uncertainties
 include an overall normalization uncertainty, common to both $p+p$ and $p+d$ cross sections.
@@ -386,7 +389,7 @@ The extracted cross sections are also compared to the color evaporation model (C
 in \cref{fig:cs_xF_CEM}. 
 In the CEM framework, the hadronization probability is independent of the underlying sub-process,
 and it is typically obtained from fitting to data.
-As shown in \cref{fig:cs_xF_CEM}, the measured $J/\psi$ $x_F$ distributions are also in good agreement with CEM calculations,
+As shown in \cref{fig:cs_xF_CEM} of the Supplemental Material, the measured $J/\psi$ $x_F$ distributions are also in good agreement with CEM calculations,
 but the CEM calculations tend to underestimate the $\psi\left(2S\right)$ cross section at large $x_F$. 
 
 
@@ -414,10 +417,10 @@ It should be noted that the relative importance of these subprocesses remains un
 and depends on the production model used~\cite{vogt2000}.
 Unlike NRQCD, the fragmentation probability in CEM is independent of the underlying sub-process,
 and only depends on the final charmonium state. 
-Hence, CEM would suggest the $x_F$ distribution to be identical in $J/\psi$ and $\psi\left(2S\right)$,
+Hence, CEM would suggest the $x_F$ distribution to be identical for $J/\psi$ and $\psi\left(2S\right)$,
 except for the relative fraction of $\psi\left(2S\right)$ production.
-And therefore CEM would predict the $\sigma_{\psi\left(2S\right)}/\sigma_{J/\psi}$ ratio to be independent of $x_F$,
-which qualitatively disagree with the data shown in \cref{fig:psi_ratio}.
+Therefore CEM would predict the $\sigma_{\psi\left(2S\right)}/\sigma_{J/\psi}$ ratio to be independent of $x_F$,
+which qualitatively disagrees with the data shown in \cref{fig:psi_ratio}.
 
 The $p_T$ dependence of the $J/\psi$ and $\psi\left(2S\right)$
 cross sections is shown in \cref{fig:cs_pT} and listed in \cref{tab:ptcros}
@@ -509,7 +512,7 @@ at lower $x_F$. For comparison, the black dot-dashed curve
 in \cref{fig:pdpp}, corresponding to the NLO calculation for the Drell-Yan cross
 section ratio, gives significantly larger values for the ratio in qualitative
 agreement with the data.
-Our results are also compared with CEM calculations in \cref{fig:pdpp_CEM}.
+Our results are also compared with CEM calculations in \cref{fig:pdpp_CEM} of the Supplemental Material.
 
 In summary, the SeaQuest experiment has measured
 the cross sections for $J/\psi$ and $\psi\left(2S\right)$ in $p+p$ and
@@ -560,17 +563,29 @@ Fermilab is managed by Fermi Research Alliance, LLC (FRA), acting under Contract
 \bibliographystyle{elsarticle-num}
 \bibliography{reference}
 \clearpage
-\appendix
-\section{Supplemental Material}
+
+%\setcounter{equation}{0}
+\setcounter{figure}{0}
+%\setcounter{table}{0}
+\setcounter{section}{0}
+%\setcounter{page}{1}
+%\makeatletter
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thesection}{S-\Roman{section}}
+%\renewcommand{\bibnumfmt}[1]{[S#1]}
+%\renewcommand{\citenumfont}[1]{S#1}
+\section*{Supplemental Material}
 \Cref{fig:cs_xF_CEM} shows the comparison of the extracted charmonium cross section with calculations using CEM~\cite{nason1988,nason1989,mangano1993,schuler1996,nelson2013}
 and nucleon PDFs from CT18~\cite{hou2021} and NNPDF4.0~\cite{ball2022a},
-The normalization of the calculations are obtained from fitting to our measurements. 
+The normalization of the calculations is obtained from fitting to our measurements. 
 The measured $J/\psi$ cross sections are in good agreement with the CEM calculations,
 but the CEM calculations underestimate the $\psi\left(2S\right)$ at large $x_F$.
 It should be noted that in the CEM framework, the hadronization probability is independent of the underlying sub-processes,
 and only depends on the final charmonium states.
 Hence, in CEM, the shape of the $x_F$ distributions are nearly identical for $J/\psi$ and $\psi(2S)$.
-And consequently, CEM would predict the $\sigma_{\psi(2S)}/\sigma_{J/\psi}$ ratio to be largely independent of $x_F$.
+Consequently, CEM would predict the $\sigma_{\psi(2S)}/\sigma_{J/\psi}$ ratio to be largely independent of $x_F$.
 \begin{figure}[ht!]
 	\includegraphics[width=\linewidth]{cs_xF_NNPDF_CT18_eff_full_CEM}
 	\caption{
@@ -578,7 +593,7 @@ And consequently, CEM would predict the $\sigma_{\psi(2S)}/\sigma_{J/\psi}$ rati
 		%section per nucleon $d\sigma / d x_F$ for $J/\psi$ and $\psi\left(2S\right)$
 		%production in $p+p$ and $p+d$ interactions at \SI{120}{\GeV}, integrated over $p_T$.
 		%The error bars represent the total uncertainties.
-		Same as \cref{fig:cs_xF}, except that the curves correspond to CEM calculation~\cite{nason1988,nason1989,mangano1993,schuler1996,nelson2013}
+		Same as \cref{fig:cs_xF}, except that the curves correspond to CEM calculations~\cite{nason1988,nason1989,mangano1993,schuler1996,nelson2013}
 		using the nucleon PDFs from CT18~\cite{hou2021} and NNPDF4.0~\cite{ball2022a}.
 		The normalizations are obtained by fitting to the data.
 		The error bands indicate 68\% confidence level from the PDFs.}
