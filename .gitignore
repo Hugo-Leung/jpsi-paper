@@ -1,3 +1,5 @@
+.DS_Store
+
 ## Core latex/pdflatex auxiliary files:
 *.aux
 *.lof
@@ -25,6 +27,8 @@
 .pdf
 build/
 diff/ 
+comments/
+backup/
 
 ## Bibliography auxiliary files (bibtex/biblatex/biber):
 *.bbl
